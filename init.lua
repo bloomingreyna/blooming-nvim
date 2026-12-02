@@ -61,16 +61,14 @@ cmp.setup({
     }
 })
 
-local default_capabilities = require('cmp_nvim_lsp').default_capabilities()
-vim.lsp.config('clangd', {
-    capabilities = default_capabilities,
-    cmd = {
-        'clangd',
-        '--header-insertion=never'
-    }
-})
+-- local default_capabilities = require('cmp_nvim_lsp').default_capabilities()
+vim.lsp.config('clangd', require('lsp.clangd'))
+vim.lsp.config('lua_ls', require('lsp.lua_ls'))
+vim.lsp.config('cmake', require('lsp.cmake'))
 
 vim.lsp.enable('clangd')
+vim.lsp.enable('lua_ls')
+vim.lsp.enable('cmake')
 
 require('lualine').setup({})
 
@@ -125,7 +123,7 @@ end
 
 vim.keymap.set('n', '<leader>cmd', create_terminal)
 
-require('everforest').setup({
-    background = 'hard'
+require('onedark').setup({
+    transparent = true
 })
-vim.cmd.colorscheme('everforest')
+vim.cmd.colorscheme('onedark')

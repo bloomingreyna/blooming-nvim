@@ -15,6 +15,7 @@ vim.pack.add({
     'https://github.com/ellisonleao/gruvbox.nvim',
     'https://github.com/maxmx03/solarized.nvim',
     'https://github.com/neanias/everforest-nvim',
+    'https://github.com/navarasu/onedark.nvim',
 
     'https://github.com/nvim-tree/nvim-tree.lua',
     'https://github.com/nvim-tree/nvim-web-devicons',
@@ -27,5 +28,5 @@ vim.pack.add({
 
     'https://github.com/nvim-lualine/lualine.nvim',
 
-    'https://github.com/nvim-lua/plenary.nvim'
+    'https://github.com/nvim-lua/plenary.nvim',
 })
